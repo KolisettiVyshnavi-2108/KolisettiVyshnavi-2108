@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**KolisettiVyshnavi-2108/KolisettiVyshnavi-2108** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Vaishnavi Kolisetti
 
-Here are some ideas to get you started:
+**AI & Data Science Undergraduate | Aspiring AI Engineer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Computer Science undergraduate specializing in Artificial Intelligence and Data Science, with a strong interest in building practical AI-driven applications.
+
+I have research experience in deep learning and audio processing through a three-month internship at the Indian Institute of Science (IISc), Bangalore.
+
+My interests include Machine Learning, Deep Learning, Generative AI, and software development.
+
+Currently, I am strengthening my technical skills and building projects that solve practical problems.
+
+---
+
+### Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Deep Learning
+- Generative AI
+- Backend Development
+- Software Engineering
