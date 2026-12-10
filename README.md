@@ -1,5 +1,5 @@
 
-# Vaishnavi Kolisetti
+# Vyshnavi Kolisetti
 
 **AI & Data Science Undergraduate | Aspiring AI Engineer**
 
